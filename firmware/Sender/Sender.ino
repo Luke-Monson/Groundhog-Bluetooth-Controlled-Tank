@@ -2,7 +2,7 @@
 #include <WiFi.h>
 #include <esp_wifi.h>
 // REPLACE WITH YOUR RECEIVER'S MAC ADDRESS
-uint8_t receiverAddress[] = {0x20, 0xE7, 0xC8, 0x7A, 0xDA, 0x48};
+uint8_t receiverAddress[] = {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF};
 // Create struct_message
 typedef struct struct_message {
     bool l;
