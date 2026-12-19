@@ -1,8 +1,12 @@
 # Assembly Guide
 ## Table of Contents
-    -[Bill of Materials](#bill-of-materials)
-    -[Assembly](#assembly)
-    -[Operation](#operation)
+[Bill of Materials](#bill-of-materials)
+
+[Tank Assembly](#tank-assembly)
+
+[Case Assembly](#case-assembly)
+
+[Operation](#operation)
 ## Bill of Materials
 
 ### Printed Parts
@@ -21,6 +25,7 @@
 | ESP-32 Cover | 1 |
 | ESP-32 Case | 1 |
 | ESP-32 Case Cover | 1 |
+
 ![Printed Parts](/images/Printed%20Parts.webp)
 
 ### Purchased Parts
@@ -42,6 +47,7 @@
 | JST to Open Lead Connector | 1 | [Amazon](https://www.amazon.com/gp/product/B0HFNCZBX7?ref=ppx_pt2_dt_b_prod_image&th=1) [Adafruit](https://www.adafruit.com/product/3814?gad_source=1&gad_campaignid=23986111167&gbraid=0AAAAADx9JvR6YcuEZ8Fb0sZMItavbSmjO&gclid=Cj0KCQiA0JPZBhDlARIsABD51_E0nd3aQcMNq8EG5urFQGzH8vNmk-O8g__KjhZTVXZeWYlUDjoxsGUaAuOSEALw_wcB)
 | (optional) 2s LiPo Overdraw Alarm | 1 | [Amazon](https://www.amazon.com/clp/B013U1CP08?lv=shuf&channelId=500&ref_=ppx_yo2ov_dt_b_fed_asin_title)
 | (optional) Superglue | 1 |
+
 ![Purchased Parts](/images/Purchased%20Parts.webp)
 
 
@@ -111,7 +117,7 @@ Insert the USB cover to the port outside of the base next to the ESP-32's USB po
 Insert the female SMA connector into the port on the indise of the roof and screw the male terminal onto the outside of the roof. Then use 4 18mm m3 bolts and nuts to fix the roof to the body while keeping the wires inside.
 The tank is done!
 ![hero](/images/Hero.webp)
-## Sender Assembly
+## Case Assembly
 
 ### Install ESP-32 and Cover
 Insert the female SMA connector into the port on the back of the case and screw the antenna onto the outside
@@ -138,7 +144,7 @@ The tank works with standard keyboard repeat delay, but it stutters because keyb
 ## Operation
 SAFETY NOTE: Always make sure that your lipo battery is properly charged before and during operation or else the battery will be damaged. Recharging a damaged LiPo is a fire hazard.
 
-First, plug in the tank before plugging in the sender.
+First, power on the tank with the battery before plugging in the sender to your computer.
 Open up your configured serial terminal.
 
 It should say this: 
