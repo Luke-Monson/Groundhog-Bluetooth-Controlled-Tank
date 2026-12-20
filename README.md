@@ -13,7 +13,7 @@ I made the Groundhog because I wanted to design my own rc tank. It uses an ESP-3
 
 ## Links
 
-Thinginverse
+[Thingiverse](https://www.thingiverse.com/thing:7456215)
 
 [BOM & Assembly Guide](/docs/Assembly%20Guide.md)
 
