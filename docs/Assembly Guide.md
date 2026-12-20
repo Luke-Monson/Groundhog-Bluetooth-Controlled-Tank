@@ -13,19 +13,19 @@
 ### Printed Parts
 | Part Name | Quantity |
 | :--- | :--- |
-| Body | 1 | 
-| Roof | 1 |
-| Front Wheel | 2 |
-| Rear Wheel | 2 |
-| Track | 58 |
-| Track Pin | 58 |
-| Right Side Skirt | 1 |
-| Left Side Skirt | 1 |
-| USB Cover | 1 |
-| Battery Cover | 1 |
-| ESP-32 Cover | 1 |
-| ESP-32 Case | 1 |
-| ESP-32 Case Cover | 1 |
+| [Body](/CAD/Tank/Export/STL/Body.STL) | 1 | 
+| [Roof](/CAD/Tank/Export/STL/Roof.STL) | 1 |
+| [Front Wheel](/CAD/Tank/Export/STL/Front%20Wheel.STL) | 2 |
+| [Rear Wheel](/CAD/Tank/Export/STL/Rear%20Wheel.STL) | 2 |
+| [Track](/CAD/Tank/Export/STL/Track.STL) | 58 |
+| [Track Pin](/CAD/Tank/Export/STL/Track%20Pin.STL) | 58 |
+| [Right Side Skirt](/CAD/Tank/Export/STL/Side%20Skirt%20R.STL) | 1 |
+| [Left Side Skirt](/CAD/Tank/Export/STL/Side%20Skirt%20L.STL) | 1 |
+| [USB Cover](/CAD/Tank/Export/STL/USB%20Cover.STL) | 1 |
+| [Battery Cover](/CAD/Tank/Export/STL/Battery%20Cover.STL) | 1 |
+| [ESP-32 Cover](/CAD/Tank/Export/STL/Esp-32%20Cover.STL) | 1 |
+| [ESP-32 Case](/CAD/Case/Export/ESP32%20Case.STL) | 1 |
+| [ESP-32 Case Cover](/CAD/Case/Export/ESP32%20Vented%20Tab.STL) | 1 |
 
 ![Printed Parts](/images/Printed%20Parts.webp)
 
@@ -41,7 +41,7 @@
 | 30mm M3 Bolt | 6 | Included in Amazon
 | 18mm M3 Bolt | 7 | Included in Amazon
 | 10mm M3 Bolt | 3 | Included in Amazon
-| F-F Jumper Cables | 6 | [Amazon](amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_1_sspa?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.tjHxIQLJsk16_0YVtUGN6TXawcnUtVG6TrwCqnjaFDJwkFGoV1DZ7iKVrSMofERjVHSuL2h6uofs7yLjefc6g4N5Yu3MfWI_sRTEeK_nj0UyFmrV8hHnGH3tsiPuyudvw3f4tbUdFgocHMHfp6EJUSkgQ27TieLv1fkpX2oo9dSkHH29b-Qqyy41DdW58fOd70WV9dX6VJP7_gNp6R62VD9IuAOUqJQAbf5ujzBAn2Q.H9CosCYHD_7G3snJTrZB5XpVcNWFWXpHrxg-bekR_sw&dib_tag=se&keywords=jumper+cables&plpRedirect=mhFallback&qid=1797636283&refinements=p_85%3A2470955011&rps=1&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) <br> [Digikey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1950/6827084?gclsrc=aw.ds&gad_source=1&gad_campaignid=24316524447&gbraid=0AAAAADrbLlhl_M8ADtnjc7i1Pvmc7gpsy&gclid=Cj0KCQiA0JPZBhDlARIsABD51_EKVh579SCCR9MH36e2akrpwXiXCkHZhutZYyrUP4IaGAPb58kom2IaArCvEALw_wcB) <br> [Adafruit](https://www.adafruit.com/product/1951)
+| F-F Jumper Cables | 6 | [Amazon](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_1_sspa?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.tjHxIQLJsk16_0YVtUGN6TXawcnUtVG6TrwCqnjaFDJwkFGoV1DZ7iKVrSMofERjVHSuL2h6uofs7yLjefc6g4N5Yu3MfWI_sRTEeK_nj0UyFmrV8hHnGH3tsiPuyudvw3f4tbUdFgocHMHfp6EJUSkgQ27TieLv1fkpX2oo9dSkHH29b-Qqyy41DdW58fOd70WV9dX6VJP7_gNp6R62VD9IuAOUqJQAbf5ujzBAn2Q.H9CosCYHD_7G3snJTrZB5XpVcNWFWXpHrxg-bekR_sw&dib_tag=se&keywords=jumper+cables&plpRedirect=mhFallback&qid=1797636283&refinements=p_85%3A2470955011&rps=1&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) <br> [Digikey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1950/6827084?gclsrc=aw.ds&gad_source=1&gad_campaignid=24316524447&gbraid=0AAAAADrbLlhl_M8ADtnjc7i1Pvmc7gpsy&gclid=Cj0KCQiA0JPZBhDlARIsABD51_EKVh579SCCR9MH36e2akrpwXiXCkHZhutZYyrUP4IaGAPb58kom2IaArCvEALw_wcB) <br> [Adafruit](https://www.adafruit.com/product/1951)
 | M-F Jumper Cables | 2 | Included in Amazon <br> [Digikey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1954/6827087?gclsrc=aw.ds&gad_source=1&gad_campaignid=24445283752&gbraid=0AAAAADrbLlhenuc11idlLw7XfmcHPhAg-&gclid=Cj0KCQiA0JPZBhDlARIsABD51_E_idgLT3lOTFL5D7spEZc2KS4QP9kz_8JrpIzTAytjnN-GI1KQIEUaAlEREALw_wcB) <br> [Adafruit](https://www.adafruit.com/product/1953)
 | MP2307 5v Step-Down Converter | 1 | [Amazon](https://www.amazon.com/dp/B09WKCBXKK?plpRedirect=mhFallback&ref=clp_hp_h_pc) <br> [Adafruit](https://www.adafruit.com/product/1385?gad_source=1&gad_campaignid=23986111167&gbraid=0AAAAADx9JvTqJmQmO4U90seUecuKBt1ZJ&gclid=Cj0KCQiAw8TYBhCLARIsAORGCx7Hw0LR0gSnR2kwkV6N0nPnwL5uHD4l5a7YPl2Bw6PxSu-NxS4f_C4aAl4LEALw_wcB)
 | 2s LiPo Battery | 1 | [Amazon](https://www.amazon.com/dp/B0DYCR47GW?plpRedirect=mhFallback&ref=clp_hp_h_pc)
@@ -120,8 +120,8 @@ Flash [receiver.ino](/firmware/Reciever/Reciever.ino) to the ESP-32. It will pri
 Insert the USB cover to the port outside of the base next to the ESP-32's USB port and screw it in with a 10mm m3 bolt and a nut.
 ![SMA Antenna](/images/SMA%20Antenna.webp)
 Insert the female SMA connector into the port on the inside of the roof and screw the male terminal onto the outside of the roof. Then use 4 18mm m3 bolts and nuts to fix the roof to the body while keeping the wires inside.
-The tank is done!
 ![hero](/images/Hero.webp)
+The tank is done!
 ## Case Assembly
 
 ### Install ESP-32 and Cover
@@ -135,7 +135,9 @@ Open [Sender.ino](/firmware/Sender/Sender.ino) and edit this line to match the r
 
 `uint8_t receiverAddress[] = {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF};`
 
-The board should be printing this to 115200 Serial:
+Flash [Sender.ino](/firmware/Sender/Sender.ino) to the ESP-32, then power on the tank.  
+
+The board should be printing this to 115200 serial:
 
 `Last Packet Send Status: Stop`
 
@@ -143,9 +145,9 @@ The sender is done!
 ## Control Software
 
 ### Download and configure a Serial Monitor
-You will need a serial terminal that allows you to turn off local line editing. The one it used is PuTTY. You will need to turn off local line editing and local echo. Then, select your serial port and set the rate to 115200 baud.
+You will need a serial terminal that allows you to turn off local line editing. The one I used is PuTTY. You will need to turn off local line editing and local echo. Then, select your serial port and set the rate to 115200 baud.
 ### (optional) Configure your Keyboards repeat Delay
-The tank works with standard keyboard repeat delay, but it stutters because keyboards take some time to recognize a held-down key. For the smoothest control, download a program that allows you to alter your keyboard's repeat delay to be less than 50ms. I used FilterKeys.
+The tank works with standard keyboard repeat delay, but it stutters because keyboards take some time to recognize a held-down key. For the smoothest control, download a program that allows you to alter your keyboard's repeat delay to be less than 50ms. I used FilterKeys for this.
 ## Operation
 SAFETY NOTE: Always make sure that your lipo battery is properly charged before and during operation or else the battery will be damaged. Recharging a damaged LiPo is a fire hazard.
 
